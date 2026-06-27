@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atrium 57 | Luxury Automatic Watch</title>
+    <meta
+      name="description"
+      content="A modern luxury watch website with a scroll-driven hero animation."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23090b0e'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23d7ad62' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d7ad62'/%3E%3C/svg%3E"
+    />
+    <link rel="preload" as="image" href="assets/frames/frame_000000.jpg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Atrium 57 home">
+        <span class="brand-mark"></span>
+        <span>Atrium 57</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#calibre">Calibre</a>
+        <a href="#finish">Finish</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <a class="header-action" href="#reserve">Enquire</a>
+    </header>
+
+    <main id="top">
+      <section class="hero-sequence" aria-label="Atrium 57 watch reveal">
+        <div class="hero-sticky">
+          <canvas
+            id="watch-canvas"
+            width="1280"
+            height="720"
+            aria-label="Animated exploded view of a luxury automatic watch"
+          ></canvas>
+          <div class="canvas-shade"></div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">Automatic calibre / two-tone steel</p>
+            <h1>Atrium 57</h1>
+            <p>
+              A poised expression of mechanical depth, polished gold accents,
+              and architectural precision.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a href="#calibre" class="button primary">Explore</a>
+              <a href="#reserve" class="button secondary">Reserve</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics" aria-label="Watch highlights">
+            <span><strong>300m</strong> water resistance</span>
+            <span><strong>70h</strong> power reserve</span>
+            <span><strong>904L</strong> steel case</span>
+          </div>
+
+          <div class="scroll-meter" aria-hidden="true">
+            <span id="scroll-progress"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" id="calibre">
+        <div class="section-inner split">
+          <div>
+            <p class="eyebrow">Calibre A57</p>
+            <h2>Built around a movement you can feel before you see it.</h2>
+          </div>
+          <p>
+            The Atrium 57 pairs a slim automatic engine with a balanced rotor,
+            jeweled pivots, and a sealed architecture tuned for daily wear. Its
+            presence is precise, quiet, and confident.
+          </p>
+        </div>
+      </section>
+
+      <section class="feature-grid" id="finish">
+        <article class="feature-card">
+          <span class="feature-index">01</span>
+          <h3>Brushed restraint</h3>
+          <p>
+            Alternating brushed and polished links catch light without shouting,
+            giving the bracelet a clean formal rhythm.
+          </p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">02</span>
+          <h3>Deep blue dial</h3>
+          <p>
+            Applied indices, warm metallic markers, and a ceramic-style bezel
+            bring depth to a compact, legible face.
+          </p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-index">03</span>
+          <h3>Daily precision</h3>
+          <p>
+            A shock-protected automatic movement and screw-down crown keep the
+            watch composed from desk to coastline.
+          </p>
+        </article>
+      </section>
+
+      <section class="reserve-panel" id="reserve">
+        <div class="reserve-content">
+          <p class="eyebrow">Private allocation</p>
+          <h2>Made in limited monthly releases.</h2>
+          <p>
+            Each piece is individually regulated, inspected, and paired with a
+            numbered certificate before dispatch.
+          </p>
+        </div>
+        <a class="button primary dark" href="mailto:concierge@example.com"
+          >Contact concierge</a
+        >
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
